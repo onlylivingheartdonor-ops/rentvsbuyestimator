@@ -1,13 +1,11 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  trailingSlash: false,
-  
+  // This calculator now lives on MoneyWise Calculator
   async redirects() {
     return [
       {
         source: '/:path*',
-        has: [{ type: 'host', value: 'buyorrentcalculator.com' }],
-        destination: 'https://www.buyorrentcalculator.com/:path*',
+        destination: 'https://www.moneywisecalculator.com/tools/rent-vs-buy',
         permanent: true,
       },
     ]
